@@ -71,7 +71,10 @@ export default function Home() {
               <div className="text-[11px] mt-0.5" style={{color: 'rgba(255,255,255,0.5)'}}>Accra, Ghana - Remote Worldwide - EST Hours | Founder: Floran Dieudonnie</div>
             </div>
           </div>
-          <a href="mailto:info@novi-llc.com" className="bg-white px-5 py-2.5 rounded-lg text-sm font-bold shadow" style={{color: '#0A2A7A'}}>Book a Call</a>
+          <div className="flex items-center gap-3">
+            <a href="#our-work" className="text-sm font-bold px-4 py-2.5 rounded-lg border border-white/30" style={{color: '#FFFFFF'}}>Our Work</a>
+            <a href="mailto:info@novi-llc.com" className="bg-white px-5 py-2.5 rounded-lg text-sm font-bold shadow" style={{color: '#0A2A7A'}}>Book a Call</a>
+          </div>
         </div>
       </header>
 
@@ -193,6 +196,54 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ===== OUR WORK SECTION - INSERTED HERE ===== */}
+      <section id="our-work" className="bg-white py-16 scroll-mt-20">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-xs uppercase tracking-widest font-semibold mb-3" style={{color: '#0A2A7A'}}>Our Work — Portfolio</div>
+          <h2 className="text-[36px] md:text-[44px] font-semibold leading-[1.05] tracking-[-0.02em] max-w-[560px]" style={{color: '#0A2A7A', fontFamily: 'serif'}}>Proof, not promises.</h2>
+          <p className="mt-3 text-[17px] leading-7 max-w-[640px]" style={{color: '#5A5A5A'}}>What we build and fix for $5k+ to $100k+/mo Shopify stores. By Novi LLC Ghana — Shopify Partner + Klaviyo Partner.</p>
+          <div className="mt-8 grid gap-5">
+            <div className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
+              <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 01 — SHOPIFY BUILD</div>
+              <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Novi LLC Ghana — Agency Website</div>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built novi-llc.com from scratch. Mobile-first, fast loading, clear offer for Shopify Leak-Detection. Built to separate Novi LLC Ghana from the US space company and convert visitors to audit calls.</p>
+              <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Shopify Partner</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Next.js / Vercel</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Mobile-First</span>
+              </div>
+            </div>
+            <div className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
+              <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 02 — SHOPIFY LEAK AUDIT / CRO</div>
+              <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Shopify Leak Audit — $5k+ Store</div>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Full Inbox Radar audit in 24h — homepage, product page, checkout, mobile speed. Found leaks in abandoned checkout, slow product images, and weak product descriptions. Fixed in 14 days.</p>
+              <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Inbox Radar</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">CRO / UX</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">23% Leak Recovery</span>
+              </div>
+            </div>
+            <div className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
+              <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 03 — KLAVIYO RETENTION</div>
+              <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Klaviyo Retention Setup — Shopify Store</div>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Set up Welcome Flow, Abandoned Cart Flow, Post-Purchase Flow + Campaigns. Fixed deliverability — Spam to Inbox in 72h. Recovered lost sales from abandoned carts and increased repeat purchases.</p>
+              <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Klaviyo Partner</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Flows + Campaigns</span>
+                <span className="border rounded-full px-3 py-1 bg-blue-50">Spam → Inbox in 72h</span>
+              </div>
+            </div>
+            <div className="block bg-[#0A2A7A] rounded-2xl border border-[#0A2A7A] p-6 hover:shadow-lg transition text-white">
+              <div className="text-xs uppercase tracking-widest font-semibold text-white/60">NEXT STEP</div>
+              <div className="mt-2 text-xl font-bold text-white">Want this for your store?</div>
+              <div className="mt-1 text-sm text-white/70">We map your leaks in 24 hours. Mockup First. Then we talk about price.</div>
+              <a href="mailto:info@novi-llc.com" className="mt-4 inline-block bg-white px-5 py-2.5 rounded-lg text-sm font-bold shadow" style={{color: '#0A2A7A'}}>Book a Call — info@novi-llc.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* ===== END OUR WORK SECTION ===== */}
 
       <section id="case-studies" className="bg-slate-50 border-y py-16 scroll-mt-20">
         <div className="max-w-7xl mx-auto px-6">
