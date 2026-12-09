@@ -31,8 +31,9 @@ export default function OurWork() {
           Our Work
         </h1>
         <p className="mt-4 text-[17px] md:text-[18px] leading-7 max-w-[640px]" style={{color: '#5A5A5A'}}>
-          Proof, not promises. What we build and fix for $5k+ to $100k+/mo Shopify stores. By Novi LLC Ghana — Shopify Partner + Klaviyo Partner.
+          Proof, not promises. What we build and fix for $5k+ to $100k+/mo Shopify stores.
         </p>
+        <p className="mt-3 text-sm font-semibold" style={{color: '#0A2A7A'}}>By Novi LLC Ghana — Shopify Partner + Klaviyo Partner</p>
         <div className="mt-6 flex items-center gap-4 text-xs opacity-60" style={{color: '#0A2A7A'}}><div>Accra to US Brands</div><div>EST Hours</div><div>Shopify + Klaviyo</div></div>
       </section>
 
@@ -45,7 +46,7 @@ export default function OurWork() {
             <div className="block bg-white rounded-2xl border p-6">
               <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 01 — SHOPIFY BUILD</div>
               <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Novi LLC Ghana — Agency Website</div>
-              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built novi-llc.com from scratch. Mobile-first, fast loading, clear offer for Shopify Leak-Detection. Built to separate Novi LLC Ghana from the US space company and convert visitors to audit calls.</p>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built Novi LLC Ghana from scratch. Fast loading on Mobile and Desktop, clear offer for Shopify Leak-Detection. Built to convert visitors to customers after audit calls.</p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Shopify Partner</span>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Next.js / Vercel</span>
