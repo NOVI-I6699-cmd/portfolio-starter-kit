@@ -106,7 +106,6 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <p className="text-center text-xs uppercase tracking-widest font-semibold mb-6" style={{color: '#0A2A7A'}}>Trusted Official Partners</p>
           <div className="flex flex-col md:flex-row items-center justify-center gap-6">
-            {/* Shopify Partner - Text pill for Registered tier */}
             <div className="flex items-center gap-3 bg-white border-2 border-[#96bf48] rounded-xl px-6 py-4 shadow-sm">
               <span className="text-2xl font-black text-[#96bf48]">S</span>
               <div className="text-left">
@@ -114,8 +113,6 @@ export default function Home() {
                 <div className="text-xs text-gray-500 mt-1">Registered • ID: 5205783</div>
               </div>
             </div>
-            
-            {/* Klaviyo Partner - Image badge */}
             <Image 
               src="/KPartner-BadgeTier-Cotton-Bronze.png" 
               alt="Klaviyo Partner - Bronze" 
@@ -123,8 +120,6 @@ export default function Home() {
               height={90} 
               className="h-auto"
             />
-
-            {/* Klaviyo Practitioner Certificate - Clickable */}
             <a href="https://credential.klaviyo.com/8c6d8bf6-e595-4155-80bc-cf52cc47a5af" target="_blank" rel="noopener noreferrer" className="block bg-white border rounded-xl p-2 shadow-sm hover:shadow-md transition cursor-pointer">
               <Image 
                 src="/Klaviyo Practitioner Certificate.png" 
@@ -152,8 +147,6 @@ export default function Home() {
             <p className="text-sm font-bold text-white">Floran Dieudonnie</p>
             <p className="text-[11px] mt-1" style={{color: 'rgba(255,255,255,0.5)'}}>Accra, Ghana • novi-llc.com</p>
             <p className="text-[11px] mt-1 font-semibold" style={{color: 'rgba(255,255,255,0.9)'}}>Shopify Partner + Klaviyo Partner</p>
-            
-            {/* Partner Badges under founder photo */}
             <div className="mt-5 flex flex-col items-center gap-3">
               <div className="flex items-center gap-2 bg-white/10 border border-white/20 rounded-lg px-3 py-2">
                 <span className="text-[#96bf48] font-black text-lg leading-none">S</span>
@@ -197,7 +190,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== OUR WORK SECTION - INSERTED HERE ===== */}
+      {/* ===== OUR WORK SECTION ===== */}
       <section id="our-work" className="bg-white py-16 scroll-mt-20">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-xs uppercase tracking-widest font-semibold mb-3" style={{color: '#0A2A7A'}}>Our Work — Portfolio</div>
@@ -207,7 +200,7 @@ export default function Home() {
             <div className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
               <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 01 — SHOPIFY BUILD</div>
               <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Novi LLC Ghana — Agency Website</div>
-              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built novi-llc.com from scratch. Mobile-first, fast loading, clear offer for Shopify Leak-Detection. Built to separate Novi LLC Ghana from the US space company and convert visitors to audit calls.</p>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built Novi LLC Ghana from scratch. Fast loading on Mobile and Desktop, clear offer for Shopify Leak-Detection. Built to convert visitors to customers after audit calls.</p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Shopify Partner</span>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Next.js / Vercel</span>
@@ -297,8 +290,6 @@ export default function Home() {
                 <div>(+233) 268 47 9954</div>
               </div>
               <div className="mt-4 text-xs max-w-sm leading-5" style={{color: 'rgba(255,255,255,0.7)'}}>We accept US ACH Wire and Euro payments via Grey - easy payment for US and EU brands. Based in Accra, Ghana.</div>
-              
-              {/* FOOTER PARTNER BADGES */}
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <div className="flex items-center gap-2 bg-white/10 border border-white/20 rounded-lg px-3 py-2">
                   <span className="text-[#96bf48] font-black text-lg leading-none">S</span>
