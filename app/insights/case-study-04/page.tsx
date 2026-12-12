@@ -9,7 +9,7 @@ export default function CaseStudy04() {
         </Link>
 
         <div className="mt-10">
-          <p className="text-xs tracking-[0.2em] font-bold opacity-50 leading-5 break-words" style={{color: '#0A2A7A'}}>CRO / UX — CASE STUDY 04 — Shopify Partner + Klaviyo Partner | Shopify Leak-Detection System: Inbox Radar + Klaviyo + AI Agents</p>
+          <p className="text-xs tracking-[0.2em] font-bold opacity-50 leading-5 break-words" style={{color: '#0A2A7A'}}>CRO / UX — CASE STUDY 04 — Shopify Partner + Klaviyo Partner | Shopify Development, Klaviyo Email Marketing & AI Agents</p>
 
           {/* FINAL UNIFIED SERIF H1 - matches Case 01 $40k/mo fix */}
           <h1 className="font-serif text-[26px] leading-[1.15] tracking-[-0.02em] md:text-[36px] md:leading-[1.1] font-bold mt-3 [text-wrap:balance] max-w-[20ch] md:max-w-[28ch]" style={{color: '#0A2A7A'}}>
@@ -23,21 +23,21 @@ export default function CaseStudy04() {
             Shopify Partner + Klaviyo Partner
           </p>
           <p className="mt-1 text-xs opacity-60 leading-5 break-words" style={{color: '#0A2A7A'}}>
-            Shopify Leak-Detection System: Inbox Radar + Klaviyo + AI Agents - 5 min read
+            Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents - 5 min read
           </p>
           <p className="text-lg mt-4 opacity-70 leading-7" style={{color: '#0A2A7A'}}>
-            The $0 anchor fix that stops losing 60% of binge readers.
+            The $0 anchor fix that keeps 60% of binge readers reading.
           </p>
         </div>
 
         <div className="mt-12 space-y-10">
           <div>
-            <h2 className="font-serif text-xl font-bold" style={{color: '#0A2A7A'}}>Problem — The Scroll Reset Leak</h2>
+            <h2 className="font-serif text-xl font-bold" style={{color: '#0A2A7A'}}>Problem — The Scroll Reset</h2>
             <p className="mt-3 leading-7 text-[15px] opacity-80">
-              In Novi LLC, we noticed a silent leak. A visitor reads Case Study 01, clicks Back, and lands at the top of the homepage. To read Case Study 02, they must scroll all the way down to Insights again.
+              At Novi LLC, we noticed a silent conversion killer. A visitor reads Case Study 01, clicks Back, and lands at the top of the homepage. To read Case Study 02, they must scroll all the way down to Insights again.
             </p>
             <p className="mt-3 leading-7 text-[15px] opacity-80">
-              Data: 60%+ of warm binge-readers never scroll back. They bounce. We lost them not because content was bad, but because navigation was lazy. This same leak exists on 90% of Shopify stores we audit: Collection → Product → Back drops to top of Collection. Warm product comparison intent = gone.
+              Data: 60%+ of warm binge-readers never scroll back. They bounce. We lost them not because content was bad, but because navigation was lazy. This same issue exists on 90% of Shopify stores we audit: Collection → Product → Back drops to top of Collection. Warm product comparison intent = gone.
             </p>
           </div>
 
@@ -75,10 +75,10 @@ export default function CaseStudy04() {
           <div className="border-t pt-8">
             <h2 className="font-serif text-xl font-bold" style={{color: '#0A2A7A'}}>Why This Matters For Your Shopify Store</h2>
             <p className="mt-3 leading-7 text-[15px] opacity-80">
-              You spend $$$ to bring someone to your site. They view 2-3 products. If Back = Top, you force them to re-find what they were comparing. Most won't. You just paid to leak your own traffic.
+              You spend $$$ to bring someone to your site. They view 2-3 products. If Back = Top, you force them to re-find what they were comparing. Most won&apos;t. You just paid to lose your own traffic.
             </p>
             <p className="mt-3 leading-7 text-[15px] opacity-80 font-semibold" style={{color: '#0A2A7A'}}>
-              At Novi LLC, Shopify Partner + Klaviyo Partner, we audit this as part of our Leak-Detection System — Inbox Radar, Klaviyo flows, and AI Agents for support/WhatsApp + CRO leaks in 24h. Fixed in 14 days. Turning 23% lost sales into retained revenue.
+              At Novi LLC, Shopify Partner + Klaviyo Partner, we audit this as part of our Shopify Development, Klaviyo Email Marketing &amp; AI Agents service — store builds, Klaviyo flows, and AI Agents for support/WhatsApp + CRO in 24h. Launched in 14 days. Build. Design. Scale.
             </p>
           </div>
         </div>
