@@ -3,25 +3,25 @@ export default function Page(){
   return (
     <main className="max-w-3xl mx-auto px-6 py-20 bg-white">
       <Link href="/#case-studies" className="text-sm text-[#0A2A7A]/60 hover:text-[#0A2A7A]">← Back to Case Studies</Link>
-      <p className="mt-8 text-xs tracking-widest uppercase font-semibold text-[#0A2A7A]/60">STRATEGY - 03 — Shopify Leak-Detection System: Inbox Radar + Klaviyo + AI Agents</p>
+      <p className="mt-8 text-xs tracking-widest uppercase font-semibold text-[#0A2A7A]/60">STRATEGY - 03 — Shopify Development, Klaviyo Email Marketing & AI Agents</p>
 
       {/* FINAL UNIFIED - matches Case 01 $40k/mo fix */}
-      <h1 className="font-serif mt-3 text-[26px] leading-[1.15] tracking-[-0.02em] md:text-[36px] md:leading-[1.1] font-bold [text-wrap:balance] max-w-[20ch] md:max-w-[28ch] text-[#0A2A7A]">Shopify Leak-Detection in 2026 - Inbox Radar, Klaviyo, and Retention</h1>
+      <h1 className="font-serif mt-3 text-[26px] leading-[1.15] tracking-[-0.02em] md:text-[36px] md:leading-[1.1] font-bold [text-wrap:balance] max-w-[20ch] md:max-w-[28ch] text-[#0A2A7A]">Shopify Growth in 2026 - Build, Klaviyo, and AI Agents</h1>
 
       <p className="mt-4 text-sm font-bold text-[#0A2A7A]">By Floran Dieudonnie - NOVI LLC</p>
       <p className="mt-1 text-xs font-semibold text-[#0A2A7A]">Shopify Partner + Klaviyo Partner</p>
-      <p className="mt-1 text-xs text-[#0A2A7A]/60">Shopify Leak-Detection System: Inbox Radar + Klaviyo + AI Agents - 9 min read</p>
-      <p className="mt-6 text-lg leading-relaxed text-[#0A2A7A]/70">Inbox placement is everything in 2026. Shopify brands that win are not doing more flows. They are fixing inbox leaks and retaining more revenue. Here is the full playbook we use for 7-figure Shopify brands inside our Leak-Detection System.</p>
+      <p className="mt-1 text-xs text-[#0A2A7A]/60">Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents - 9 min read</p>
+      <p className="mt-6 text-lg leading-relaxed text-[#0A2A7A]/70">Inbox placement is everything in 2026. Shopify brands that win are not doing more flows. They are building stores that convert and retaining more revenue with Klaviyo + AI Agents. Here is the full playbook we use for 7-figure Shopify brands inside Novi LLC.</p>
 
       <div className="mt-10 space-y-10 text-[15.5px] leading-7 text-[#0A2A7A]/90">
         <div className="border border-[#0A2A7A]/10 rounded-2xl p-6 bg-[#0A2A7A]/5">
-          <p className="text-sm font-bold text-[#0A2A7A]">2026 Shopify Leak-Detection Stack - TLDR — Part of Leak-Detection</p>
+          <p className="text-sm font-bold text-[#0A2A7A]">2026 Shopify Growth Stack - TLDR — Part of Novi LLC</p>
           <div className="mt-3 space-y-1 text-sm opacity-80">
             <p>Inbox placement audit on every money flow</p>
             <p>Klaviyo Primary Tab recovery system</p>
             <p>LCP under 2.5s on checkout for retention</p>
             <p>Internal linking for collection revenue</p>
-            <p>Inbox Radar + Klaviyo + AI Agents to retain revenue</p>
+            <p>Shopify Development + Klaviyo + AI Agents to grow revenue</p>
           </div>
         </div>
 
@@ -37,7 +37,7 @@ export default function Page(){
         </div>
 
         <div>
-          <h2 className="font-serif text-xl font-bold text-[#0A2A7A]">2. Collection Flows - Where Most Brands Lose</h2>
+          <h2 className="font-serif text-xl font-bold text-[#0A2A7A]">2. Collection Flows - Where Most Brands Stall</h2>
           <p className="mt-3 opacity-80">Shopify auto-adds flows, but 90% of stores have broken placement on collection and checkout sequences.</p>
           <div className="mt-3 rounded-xl border border-[#0A2A7A]/10 p-4 bg-white text-sm">
             <p className="font-bold">Fix checklist:</p>
@@ -53,13 +53,13 @@ export default function Page(){
           <ul className="mt-3 space-y-3 opacity-80 list-disc pl-5">
             <li><strong>Flow Audit:</strong> Most brands have 18 flows, need 9 high-converting ones.</li>
             <li><strong>Image Strategy:</strong> WebP + fetchpriority=high on first checkout asset for faster load.</li>
-            <li><strong>Result:</strong> Our clients average retention lift 23% vs industry leaking to Promo.</li>
+            <li><strong>Result:</strong> Our clients average retention lift 23% vs industry average.</li>
           </ul>
         </div>
 
         <div>
           <h2 className="font-serif text-xl font-bold text-[#0A2A7A]">4. Internal Linking - Free 20% Lift + AI Agent Retention</h2>
-          <p className="mt-3 opacity-80">Add 3 collection links inside every collection description, link flows to collections, and add retention sitemap with top collections. Then retain that traffic with Klaviyo flows + AI Agents for WhatsApp — don't let traffic leak after you paid to get it.</p>
+          <p className="mt-3 opacity-80">Add 3 collection links inside every collection description, link flows to collections, and add retention sitemap with top collections. Then keep that traffic with Klaviyo flows + AI Agents for WhatsApp — don&apos;t let traffic drop after you paid to get it.</p>
         </div>
       </div>
 
