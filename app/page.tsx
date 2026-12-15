@@ -5,7 +5,7 @@ import WhatsAppButton from "./components/WhatsAppButton";
 
 export const metadata = {
   title: "Novi LLC — Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents | Accra, Ghana",
-  description: "Novi LLC — Shopify Partner + Klaviyo Partner. We build Shopify stores that sell. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation for DTC brands doing $5k - $100k+/mo. Build. Design. Scale. Smarter Stores. Greater Sales. Accra, Ghana — Remote Worldwide — EST Hours — Founder: Floran Dieudonnie.",
+  description: "Novi LLC — One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based Klaviyo Partner operating on full EST hours for US and EU Shopify brands. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents for DTC brands doing $5k - $100k+/mo. Accra, Ghana — Founder: Floran Dieudonnie.",
   keywords: ["Shopify Partner", "Klaviyo Partner", "Shopify Development", "Klaviyo Email Marketing", "Website Development", "AI Agents", "Shopify Partner Ghana", "Novi LLC", "Floran Dieudonnie", "independent e-commerce agency Accra Ghana"],
   openGraph: {
     title: "Novi LLC — We Build Shopify Stores That Sell",
@@ -32,7 +32,7 @@ export default function Home() {
         "alternateName": ["Novi LLC", "Novi LLC Ghana"],
         "url": "https://novi-llc.com",
         "logo": "https://novi-llc.com/novi-logo.jpg",
-        "description": "Novi LLC is an independent e-commerce agency based in Accra, Ghana. Shopify Partner + Klaviyo Partner. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation for $5k-$100k/month Shopify stores. Founded by Floran Dieudonnie, based in Accra, Ghana. Remote worldwide, EST hours. Independent company registered in Ghana.",
+        "description": "Novi LLC is an independent e-commerce agency based in Accra, Ghana. One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based Klaviyo Partner operating on full EST hours for US and EU Shopify brands. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation for $5k-$100k/month Shopify stores. Founded by Floran Dieudonnie, based in Accra, Ghana. Remote worldwide, EST hours. Independent company registered in Ghana.",
         "foundingLocation": {
           "@type": "Place",
           "address": {
@@ -96,13 +96,15 @@ export default function Home() {
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-semibold" style={{color: '#0A2A7A'}}><div>Shopify Development</div><div>Klaviyo Email Marketing</div><div>Website Development</div><div>AI Agents</div></div>
           <p className="mt-4 text-xs font-semibold" style={{color: '#0A2A7A'}}>An independent e-commerce agency based in Accra, Ghana.</p>
+          <p className="mt-2 text-xs leading-5" style={{color: '#5A5A5A'}}>One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based, operating on full EST hours for US and EU Shopify brands.</p>
         </div>
         <div className="bg-slate-50 p-2 rounded-2xl border shadow-sm"><AuditForm /></div>
       </section>
 
       <section className="bg-slate-50 border-y py-10">
         <div className="max-w-7xl mx-auto px-6">
-          <p className="text-center text-xs uppercase tracking-widest font-semibold mb-6" style={{color: '#0A2A7A'}}>Trusted Official Partners</p>
+          <p className="text-center text-xs uppercase tracking-widest font-semibold mb-2" style={{color: '#0A2A7A'}}>Trusted Official Partners</p>
+          <p className="text-center text-xs mb-6" style={{color: '#5A5A5A'}}>One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials.</p>
           <div className="flex flex-col md:flex-row items-center justify-center gap-6">
             <div className="flex items-center gap-3 bg-white border-2 border-[#96bf48] rounded-xl px-6 py-4 shadow-sm">
               <span className="text-2xl font-black text-[#96bf48]">S</span>
