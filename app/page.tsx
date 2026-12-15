@@ -4,9 +4,9 @@ import AuditForm from "./components/AuditForm";
 import WhatsAppButton from "./components/WhatsAppButton";
 
 export const metadata = {
-  title: "Novi LLC — Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents | Accra, Ghana",
-  description: "Novi LLC — One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based Klaviyo Partner operating on full EST hours for US and EU Shopify brands. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents for DTC brands doing $5k - $100k+/mo. Accra, Ghana — Founder: Floran Dieudonnie.",
-  keywords: ["Shopify Partner", "Klaviyo Partner", "Shopify Development", "Klaviyo Email Marketing", "Website Development", "AI Agents", "Shopify Partner Ghana", "Novi LLC", "Floran Dieudonnie", "independent e-commerce agency Accra Ghana"],
+  title: "Novi LLC — Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation | Accra, Ghana",
+  description: "Novi LLC — One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based Klaviyo Partner operating on full EST hours for US and EU Shopify brands. Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation for DTC brands doing $5k - $100k+/mo. Accra, Ghana — Founder: Floran Dieudonnie.",
+  keywords: ["Shopify Partner", "Klaviyo Partner", "Shopify Development", "Klaviyo Email Marketing", "Website Development", "AI Agents & Automation", "Shopify Partner Ghana", "Novi LLC", "Floran Dieudonnie", "independent e-commerce agency Accra Ghana"],
   openGraph: {
     title: "Novi LLC — We Build Shopify Stores That Sell",
     description: "Shopify Development, Klaviyo Email Marketing, Website Development & AI Agents & Automation for $5k-$100k/mo Shopify stores. Founder Floran Dieudonnie.",
@@ -94,7 +94,7 @@ export default function Home() {
             <div className="border rounded-xl p-3 bg-slate-50"><div className="text-sm font-bold" style={{color: '#0A2A7A'}}>$20k/mo</div><div className="text-xs opacity-60 mt-1">Build + Retention</div></div>
             <div className="border rounded-xl p-3 bg-slate-50"><div className="text-sm font-bold" style={{color: '#0A2A7A'}}>$100k/mo</div><div className="text-xs opacity-60 mt-1">Scale + Automation</div></div>
           </div>
-          <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-semibold" style={{color: '#0A2A7A'}}><div>Shopify Development</div><div>Klaviyo Email Marketing</div><div>Website Development</div><div>AI Agents</div></div>
+          <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-semibold" style={{color: '#0A2A7A'}}><div>Shopify Development</div><div>Klaviyo Email Marketing</div><div>Website Development</div><div>AI Agents &amp; Automation</div></div>
           <p className="mt-4 text-xs font-semibold" style={{color: '#0A2A7A'}}>An independent e-commerce agency based in Accra, Ghana.</p>
           <p className="mt-2 text-xs leading-5" style={{color: '#5A5A5A'}}>One of the few Ghana-based agencies with verified Klaviyo Partner and Practitioner credentials. Accra-based, operating on full EST hours for US and EU Shopify brands.</p>
         </div>
@@ -156,7 +156,7 @@ export default function Home() {
               <p>After auditing 40+ stores, the pattern is clear: most stores don&apos;t have a traffic problem. They have a conversion problem — slow pages, weak product pages, and Klaviyo flows that don&apos;t recover revenue.</p>
               <p>At Novi LLC, we fix that with Shopify Development, Klaviyo Email Marketing, Website Development &amp; AI Agents &amp; Automation — launched in 14 days.</p>
               <p className="font-bold text-white">We build. We design. We scale. Smarter Stores. Greater Sales.</p>
-              <p className="font-semibold tracking-wide" style={{color: 'rgba(255,255,255,0.7)'}}>Novi LLC — Shopify Partner + Klaviyo Partner — Shopify Development, Klaviyo Email Marketing, Website Development &amp; AI Agents — Accra, Ghana — Remote Worldwide — EST Hours — Founder: Floran Dieudonnie</p>
+              <p className="font-semibold tracking-wide" style={{color: 'rgba(255,255,255,0.7)'}}>Novi LLC — Shopify Partner + Klaviyo Partner — Shopify Development, Klaviyo Email Marketing, Website Development &amp; AI Agents &amp; Automation — Accra, Ghana — Remote Worldwide — EST Hours — Founder: Floran Dieudonnie</p>
               <p className="text-sm" style={{color: 'rgba(255,255,255,0.85)'}}>An independent e-commerce agency based in Accra, Ghana. Novi LLC is an independent company registered in Ghana.</p>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function Home() {
           <div className="p-8 md:p-10 text-white" style={{backgroundColor: '#0A2A7A'}}>
             <div className="text-xs uppercase tracking-widest font-semibold mb-3" style={{color: 'rgba(255,255,255,0.5)'}}>Our Goal / Vision</div>
             <h3 className="text-[32px] md:text-[36px] font-semibold leading-[1.05] tracking-[-0.02em]" style={{fontFamily: 'serif'}}>To become the go-to Shopify partner for $5k+ stores.</h3>
-            <p className="mt-4 text-sm leading-6" style={{color: 'rgba(255,255,255,0.6)'}}>Build. Design. Scale. Shopify + Klaviyo + AI Agents. Accra to US and EU - EST Hours.</p>
+            <p className="mt-4 text-sm leading-6" style={{color: 'rgba(255,255,255,0.6)'}}>Build. Design. Scale. Shopify + Klaviyo + AI Agents &amp; Automation. Accra to US and EU - EST Hours.</p>
           </div>
         </div>
       </section>
@@ -189,7 +189,7 @@ export default function Home() {
             <div className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
               <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>PROJECT 01 — SHOPIFY BUILD</div>
               <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Novi LLC — Agency Website</div>
-              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built Novi LLC from scratch. Fast loading on Mobile and Desktop, clear offer for Shopify Development, Klaviyo &amp; AI Agents. Built to convert visitors to customers.</p>
+              <p className="mt-2 text-sm leading-6" style={{color: '#5A5A5A'}}>Designed and built Novi LLC from scratch. Fast loading on Mobile and Desktop, clear offer for Shopify Development, Klaviyo &amp; AI Agents &amp; Automation. Built to convert visitors to customers.</p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold" style={{color: '#0A2A7A'}}>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Shopify Partner</span>
                 <span className="border rounded-full px-3 py-1 bg-blue-50">Next.js / Vercel</span>
@@ -242,7 +242,7 @@ export default function Home() {
             </Link>
             <Link href="/insights/shopify-leak-detection-2026" className="block bg-white rounded-2xl border p-6 hover:shadow-md transition">
               <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>STRATEGY - 03 - CLICK TO READ</div>
-              <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Shopify Growth in 2026: Build, Klaviyo &amp; AI</div>
+              <div className="mt-2 text-xl font-bold" style={{color: '#0A2A7A'}}>Shopify Growth in 2026: Build, Klaviyo &amp; AI Agents &amp; Automation</div>
             </Link>
             <Link href="/insights/case-study-04" className="block bg-white rounded-2xl border p-6 hover:shadow-md transition ring-1 ring-blue-100">
               <div className="text-xs uppercase tracking-widest font-semibold" style={{color: '#0A2A7A'}}>CRO / UX - 04 - NEW - CLICK TO READ</div>
@@ -271,7 +271,7 @@ export default function Home() {
                 <span className="font-bold text-lg">Novi LLC</span>
               </div>
               <div className="mt-1 text-sm font-semibold" style={{color: '#FFFFFF'}}>Shopify Partner + Klaviyo Partner</div>
-              <div className="mt-1 text-sm" style={{color: 'rgba(255,255,255,0.8)'}}>Shopify Development, Klaviyo Email Marketing, Website Development &amp; AI Agents</div>
+              <div className="mt-1 text-sm" style={{color: 'rgba(255,255,255,0.8)'}}>Shopify Development, Klaviyo Email Marketing, Website Development &amp; AI Agents &amp; Automation</div>
               <div className="mt-2 text-sm" style={{color: 'rgba(255,255,255,0.7)'}}>Accra, Ghana - Remote Worldwide - EST Hours — Founder: Floran Dieudonnie</div>
               <div className="mt-4 space-y-1 text-sm font-medium" style={{color: 'rgba(255,255,255,0.9)'}}>
                 <div>(+233) 243 87 6362</div>
@@ -307,7 +307,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between gap-4 text-xs" style={{borderColor: 'rgba(255,255,255,0.2)', color: 'rgba(255,255,255,0.6)'}}>
-            <div>© 2026 Novi LLC — Shopify Partner + Klaviyo Partner — Shopify Development, Klaviyo &amp; AI Agents, Accra, Ghana — Founded by Floran Dieudonnie</div>
+            <div>© 2026 Novi LLC — Shopify Partner + Klaviyo Partner — Shopify Development, Klaviyo &amp; AI Agents &amp; Automation, Accra, Ghana — Founded by Floran Dieudonnie</div>
             <div className="flex gap-4">
               <a href="/privacy" className="underline hover:text-white/80">Privacy Policy</a>
               <a href="/terms" className="underline hover:text-white/80">Terms and Conditions</a>
